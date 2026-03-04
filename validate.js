@@ -1,6 +1,6 @@
 function checkSID() {
-  let sid = (document.getElementById("sid").value).trim();
-  if (sid.length == 10) {
+  let sidArr = (document.getElementById("sid").value).trim();
+  if (sidArr.length == 10 && sidArr.match(/^[0-9]+$/)) {
     return true;
   } else {
     return false;
